@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paws &amp; Care - Pet Age Calculator</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Paws &amp; Care</h1>
+    <nav aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="index.html">Care Guide</a></li>
+        <li><a href="tool.html" class="active">Pet Age Calculator</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Pet Age to Human Years Calculator</h2>
+      <p>
+        Dogs and cats mature much faster than humans during their first two years. Enter your 
+        pet's current age in whole years to see their <strong>year-by-year aging timeline</strong>.
+      </p>
+
+      <div class="tool-controls">
+        <div class="field-group">
+          <label for="pet-age">Pet's Age (1 to 30 years):</label>
+          <input type="number" id="pet-age" min="1" max="30" placeholder="e.g., 5">
+        </div>
+
+        <div class="field-group">
+          <label for="pet-type">Select Pet Type:</label>
+          <select id="pet-type">
+            <option value="dog">Dog</option>
+            <option value="cat">Cat</option>
+          </select>
+        </div>
+
+        <button type="button" id="calc-btn">Calculate</button>
+      </div>
+
+      <div id="results-area" aria-live="polite"></div>
+    </section>
+
+    <section class="card">
+      <h2>How the Calculation Works</h2>
+      <p>
+        Based on <abbr title="American Veterinary Medical Association">AVMA</abbr> aging benchmarks, 
+        pets age rapidly early in life before settling into a steady annual pace:
+      </p>
+      <ul>
+        <li><strong>Year 1:</strong> Equals 15 human years for both dogs and cats.</li>
+        <li><strong>Year 2:</strong> Adds 9 human years (24 total human years).</li>
+        <li><strong>Year 3 and beyond:</strong> Adds <em>5 human years</em> per year for dogs, and <em>4 human years</em> per year for cats.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <time datetime="2026">2026</time> Paws &amp; Care Project. Built with semantic HTML, CSS, and JavaScript.</p>
+  </footer>
+</body>
+</html>
