@@ -44,7 +44,11 @@ function handleCalculate() {
     displayError("Please enter a valid whole number of years (1 or higher).", resultsArea, ageInput);
     return;
   }
-
+  // J3: Rejects empty, negative, zero, over 30, decimal, or NaN input
+  if (rawValue === "" || Number.isNaN(petAge) || petAge <= 0 || petAge > 30 || !Number.isInteger(petAge)) {
+    displayError("Please enter a valid whole number of years between 1 and 30.", resultsArea, ageInput);
+    return;
+  }
   // Clear previous error styling and results
   ageInput.classList.remove("input-error");
   resultsArea.textContent = "";
