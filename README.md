@@ -3,7 +3,7 @@
 A two-page informational website and interactive pet-to-human age calculator built from scratch using HTML, CSS, and JavaScript.
 
 ## Live Website
-* **GitHub Pages Link:** https://github.io
+* **GitHub Pages Link:** [https://github.io](https://leen920.github.io/Lee-Nathan_Project/)
 
 ## Theme & Overview
 * **Theme:** Pets (Caring for Dogs and Cats)
