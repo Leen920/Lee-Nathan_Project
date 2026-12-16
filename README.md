@@ -1,7 +1,7 @@
 # Paws & Care — Pet Care Guide & Age Calculator
 
 * **Theme:** Pets (Caring for Dogs and Cats)
-* **Live GitHub Pages Link:** https://github.io
+* **Live GitHub Pages Link:** [https://github.io](https://leen920.github.io/Lee-Nathan_Project/)
 * **How to Use the Tool:** Open the **Pet Age Calculator** page, enter your pet's age as a whole number between 1 and 30, select **Dog** or **Cat**, and click **Calculate** to generate a year-by-year list of their equivalent human age.
 
 ---
